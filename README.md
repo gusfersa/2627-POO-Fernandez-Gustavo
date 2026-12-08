@@ -23,9 +23,16 @@ Los contenidos se organizan por parcial y por semana. Cada carpeta de semana inc
 .
 ├── README.md
 └── parcial 1/
-    └── semana 2/
+    ├── semana 2/
+    │   ├── README.md
+    │   └── automovil.py
+    └── semana 3/
         ├── README.md
-        └── automovil.py
+        ├── programacion_tradicional/
+        │   └── tradicional.py
+        └── programacion_poo/
+            ├── main.py
+            └── mascota.py
 ```
 
 | Carpeta | Descripción |
